@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": 7,
-  "label": "0.1.6",
-  "asset": "Mayak-Home-7.apk",
-  "sha256": "022dce5035ee2b7a67fc886654dcf4b06633149470bc025b4eaa859f2c15505b",
-  "bytes": 2118097
+  "version": 8,
+  "label": "0.1.7",
+  "asset": "Mayak-Home-8.apk",
+  "sha256": "e6c116dae0d46fcebc432196831702d167682bf838db1c8e60daf3406845576c",
+  "bytes": 2122193
 }
