@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": 152,
-  "label": "2.0.7",
-  "asset": "Mayak-TV-152.apk",
-  "sha256": "1221535377132b1fe6f8f8c8447d1d88a0b9ba92d5ea95b702fe94c5322bfc32",
-  "bytes": 1036757
+  "version": 155,
+  "label": "2.0.8-test",
+  "asset": "Mayak-TV-155.apk",
+  "sha256": "b793f25b9620e678478969f19e73f69316783eab4ca428ee77187198175c8410",
+  "bytes": 1044949
 }
