@@ -1,15 +1,15 @@
 {
   "packageName": "com.ak.treetv2",
-  "versionName": "0.1.4",
-  "versionCode": 5,
-  "size": 2823717,
-  "sha256": "7319d4397b5aa3538a0777430c652919b38bfa34790ba7f6851b9b59b19b2312",
-  "url": "https://raw.githubusercontent.com/alekseykoznov-hub/mayak-tv-updates/tree-tv-v2/Elka2-TV-0.1.4.apk",
+  "versionName": "0.1.5",
+  "versionCode": 6,
+  "size": 2983461,
+  "sha256": "85383e50b1a7b851a9e031ba316591c43c1f7e4497358e769b0b0bdd6de1ea3b",
+  "url": "https://raw.githubusercontent.com/alekseykoznov-hub/mayak-tv-updates/tree-tv-v2/Elka2-TV-0.1.5.apk",
   "parts": [
-    "https://raw.githubusercontent.com/alekseykoznov-hub/mayak-tv-updates/tree-tv-v2/Elka2-TV-0.1.4.part-00.b64",
-    "https://raw.githubusercontent.com/alekseykoznov-hub/mayak-tv-updates/tree-tv-v2/Elka2-TV-0.1.4.part-01.b64",
-    "https://raw.githubusercontent.com/alekseykoznov-hub/mayak-tv-updates/tree-tv-v2/Elka2-TV-0.1.4.part-02.b64",
-    "https://raw.githubusercontent.com/alekseykoznov-hub/mayak-tv-updates/tree-tv-v2/Elka2-TV-0.1.4.part-03.b64",
-    "https://raw.githubusercontent.com/alekseykoznov-hub/mayak-tv-updates/tree-tv-v2/Elka2-TV-0.1.4.part-04.b64"
+    "https://raw.githubusercontent.com/alekseykoznov-hub/mayak-tv-updates/tree-tv-v2/Elka2-TV-0.1.5.part-00.b64",
+    "https://raw.githubusercontent.com/alekseykoznov-hub/mayak-tv-updates/tree-tv-v2/Elka2-TV-0.1.5.part-01.b64",
+    "https://raw.githubusercontent.com/alekseykoznov-hub/mayak-tv-updates/tree-tv-v2/Elka2-TV-0.1.5.part-02.b64",
+    "https://raw.githubusercontent.com/alekseykoznov-hub/mayak-tv-updates/tree-tv-v2/Elka2-TV-0.1.5.part-03.b64",
+    "https://raw.githubusercontent.com/alekseykoznov-hub/mayak-tv-updates/tree-tv-v2/Elka2-TV-0.1.5.part-04.b64"
   ]
 }
